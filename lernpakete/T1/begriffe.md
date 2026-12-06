@@ -10,8 +10,8 @@ quellen: []
 klausurrelevant: true
 sprache: de-AT
 erzeugt: true
-erzeugt_aus: [konzepte/entscheidungskette.md:e790ccbcf4c9, konzepte/big-data-5v.md:623805e0ce1d, konzepte/distributed-vs-single-node.md:fbfaa3586b67, konzepte/kap-02.md:048fda0e6ac9, konzepte/fault-vs-failure.md:d3986e698565, konzepte/batch-vs-stream.md:b369d96514c9, konzepte/timeliness.md:87b829edc18e, konzepte/scalability.md:6c2649674631, konzepte/scaling-up-vs-scaling-out.md:86b3c54a6b78, konzepte/response-time.md:b002fd4dd734, konzepte/maintainability.md:6409b0470fb5, konzepte/simplicity.md:cb97c1c74e69, konzepte/operational-vs-analytical-systems.md:cb46e2f0659b, konzepte/load.md:b53d7df111f0, konzepte/fault-tolerance.md:e02dd6e95d1d, konzepte/column-oriented-storage.md:890405d446b6, konzepte/crisp-dm.md:cb96496dd6a2, konzepte/system-of-record.md:c7c2af8bc15d, konzepte/derived-data.md:954fed77a4e9, konzepte/skalenniveau-und-kenngroessen.md:e2bec2a23f93, konzepte/percentiles.md:c58fd8d780dc, konzepte/star-schema.md:8e008044732e, konzepte/fragen-kap-01-02.md:54102833fedc]
-stand: 2026-11-27
+erzeugt_aus: [konzepte/entscheidungskette.md:b9cf5f69e6d2, konzepte/big-data-5v.md:c2a579eed053, konzepte/distributed-vs-single-node.md:a9398ea48bcd, konzepte/kap-02.md:e13ddb46e2c2, konzepte/fault-vs-failure.md:83864d7af1b0, konzepte/batch-vs-stream.md:3377e9556944, konzepte/timeliness.md:f6d271023ea0, konzepte/scalability.md:050f36a7b694, konzepte/scaling-up-vs-scaling-out.md:bbf0947d3526, konzepte/response-time.md:6f3866099edc, konzepte/maintainability.md:9e1a24bb10de, konzepte/simplicity.md:29da66b35294, konzepte/operational-vs-analytical-systems.md:3cab39f7b2eb, konzepte/load.md:7f21135994fa, konzepte/fault-tolerance.md:c66a8003134b, konzepte/column-oriented-storage.md:a2f34b5f2a9b, konzepte/crisp-dm.md:31c1fd03a9c4, konzepte/system-of-record.md:b46de544d335, konzepte/derived-data.md:ea0918f1383d, konzepte/skalenniveau-und-kenngroessen.md:68f070d26599, konzepte/percentiles.md:e6c88e02fcd3, konzepte/star-schema.md:897dd4901004, konzepte/fragen-kap-01-02.md:53b921da7d49]
+stand: 2026-12-06
 version: 1
 ---
 

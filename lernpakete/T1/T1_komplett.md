@@ -10,8 +10,8 @@ quellen: []
 klausurrelevant: true
 sprache: de-AT
 erzeugt: true
-erzeugt_aus: [README.md:84505ba7af5d, begriffe.md:0dc0f61e331d, konzepte.md:06c35163d329, konzepte/entscheidungskette.md:e790ccbcf4c9, konzepte/big-data-5v.md:623805e0ce1d, konzepte/distributed-vs-single-node.md:fbfaa3586b67, konzepte/kap-02.md:048fda0e6ac9, konzepte/fault-vs-failure.md:d3986e698565, konzepte/batch-vs-stream.md:b369d96514c9, konzepte/timeliness.md:87b829edc18e, konzepte/scalability.md:6c2649674631, konzepte/scaling-up-vs-scaling-out.md:86b3c54a6b78, konzepte/response-time.md:b002fd4dd734, konzepte/maintainability.md:6409b0470fb5, konzepte/simplicity.md:cb97c1c74e69, konzepte/operational-vs-analytical-systems.md:cb46e2f0659b, konzepte/crisp-dm.md:cb96496dd6a2, konzepte/system-of-record.md:c7c2af8bc15d, konzepte/derived-data.md:954fed77a4e9, konzepte/skalenniveau-und-kenngroessen.md:e2bec2a23f93, konzepte/percentiles.md:c58fd8d780dc, aufgaben.md:e3b8c3b52338, uebung-notebook.md:0e377b2c4afe, so-fragt-die-klausur.md:f506a26daea4, prompts.md:e87be97311a9]
-stand: 2026-11-27
+erzeugt_aus: [README.md:6ebbff4d67bd, begriffe.md:365abf61f56b, konzepte.md:06c35163d329, konzepte/entscheidungskette.md:b9cf5f69e6d2, konzepte/big-data-5v.md:c2a579eed053, konzepte/distributed-vs-single-node.md:a9398ea48bcd, konzepte/kap-02.md:e13ddb46e2c2, konzepte/fault-vs-failure.md:83864d7af1b0, konzepte/batch-vs-stream.md:3377e9556944, konzepte/timeliness.md:f6d271023ea0, konzepte/scalability.md:050f36a7b694, konzepte/scaling-up-vs-scaling-out.md:bbf0947d3526, konzepte/response-time.md:6f3866099edc, konzepte/maintainability.md:9e1a24bb10de, konzepte/simplicity.md:29da66b35294, konzepte/operational-vs-analytical-systems.md:3cab39f7b2eb, konzepte/crisp-dm.md:31c1fd03a9c4, konzepte/system-of-record.md:b46de544d335, konzepte/derived-data.md:ea0918f1383d, konzepte/skalenniveau-und-kenngroessen.md:68f070d26599, konzepte/percentiles.md:e6c88e02fcd3, aufgaben.md:e3b8c3b52338, uebung-notebook.md:0e377b2c4afe, so-fragt-die-klausur.md:f506a26daea4, prompts.md:e87be97311a9]
+stand: 2026-12-06
 version: 1
 ---
 # Lernpaket T1 in einer Datei
@@ -53,7 +53,9 @@ Termin 1 der Lehrveranstaltung Big Data (BID), Samstag, 28.11.2026, 10:30 bis 14
 | 14:00 | Musterlösung 3 | Der Sonntag fehlt im Profil, Median gegen Mittelwert; Items K5 und K6 | L8 | – |
 | 14:08 | Abschluss | Drei Sätze zur Einstiegsfrage, Quiz Q1, Gruppenwahl, Ausblick auf T2 | – | – |
 
-Im Termin laufen alle drei Aufgaben ohne Agent, weil du zuerst die Arbeitsweise kennenlernst. Zu Hause gelten die drei Phasen aus [aufgaben.md](#aufgaben): ohne Agent, mit Agent, ohne Agent.
+**Nachtrag nach dem Termin:** Zyklus 3 (Input 3, Aufgabe 3, Musterlösung 3 zu Skalenniveau, Median und Perzentilen) wurde in T1 aus Zeitgründen nicht gehalten und wird in T2 als erster Zyklus nachgeholt. Die Konzeptseiten dazu in `konzepte/` (Skalenniveau und Kenngrößen, Percentiles) bleiben hier als Vorbereitung auf T2; die Übung in [uebung-notebook.md](#uebung-notebook) kannst du schon vorher machen. Die Seite zum Star Schema ist Ausblick; wo dieses Thema behandelt wird, steht noch nicht fest.
+
+Im Termin laufen alle Aufgaben ohne Agent, weil du zuerst die Arbeitsweise kennenlernst. Zu Hause gelten die drei Phasen aus [aufgaben.md](#aufgaben): ohne Agent, mit Agent, ohne Agent.
 
 ## So lernst du mit diesem Paket
 

@@ -45,7 +45,9 @@ Termin 1 der Lehrveranstaltung Big Data (BID), Samstag, 28.11.2026, 10:30 bis 14
 | 14:00 | Musterlösung 3 | Der Sonntag fehlt im Profil, Median gegen Mittelwert; Items K5 und K6 | L8 | – |
 | 14:08 | Abschluss | Drei Sätze zur Einstiegsfrage, Quiz Q1, Gruppenwahl, Ausblick auf T2 | – | – |
 
-Im Termin laufen alle drei Aufgaben ohne Agent, weil du zuerst die Arbeitsweise kennenlernst. Zu Hause gelten die drei Phasen aus [aufgaben.md](aufgaben.md): ohne Agent, mit Agent, ohne Agent.
+**Nachtrag nach dem Termin:** Zyklus 3 (Input 3, Aufgabe 3, Musterlösung 3 zu Skalenniveau, Median und Perzentilen) wurde in T1 aus Zeitgründen nicht gehalten und wird in T2 als erster Zyklus nachgeholt. Die Konzeptseiten dazu in `konzepte/` (Skalenniveau und Kenngrößen, Percentiles) bleiben hier als Vorbereitung auf T2; die Übung in [uebung-notebook.md](uebung-notebook.md) kannst du schon vorher machen. Die Seite zum Star Schema ist Ausblick; wo dieses Thema behandelt wird, steht noch nicht fest.
+
+Im Termin laufen alle Aufgaben ohne Agent, weil du zuerst die Arbeitsweise kennenlernst. Zu Hause gelten die drei Phasen aus [aufgaben.md](aufgaben.md): ohne Agent, mit Agent, ohne Agent.
 
 ## So lernst du mit diesem Paket
 
