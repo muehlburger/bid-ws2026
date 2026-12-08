@@ -18,13 +18,13 @@ version: 1
 
 ## Worum es geht
 
-Die Live-Demo aus Input 2, zum Nachmachen: drei Prüfregeln der nächtlichen Pipeline als je eine Codezelle. Im Termin lief die Demo auf dem schmutzigen Zwilling des Datensatzes; hier läuft sie zuerst auf dem sauberen Datensatz aus diesem Repo, und du siehst, wie eine Prüfregel aussieht, wenn alles in Ordnung ist. Die Zahlen des Zwillings aus der Demo stehen in der Papierfassung. Buchthema: Prüfungen gespeicherter Daten im Transform-Schritt einer Batch-Strecke (DDIA 2e, Kap. 11 „Extract–Transform–Load“ S. 476; DDIA 2e, Kap. 13 „Trust, but Verify“ S. 575) und die Frage, welche Fehler ein späterer Lauf heilt und welche nicht (DDIA 2e, Kap. 13 „Timeliness and Integrity“ S. 571). Lernziel L3: Prüfregel formulieren, spätere Lieferung einordnen, Urteil ableiten. Dauer: rund 30 Minuten einschließlich Reflexion. Syntax ist nicht klausurrelevant; die Prüfregel in einem Satz und ihre Deutung schon.
+Die Live-Demo aus Input 2, zum Nachmachen: drei Prüfregeln der nächtlichen Pipeline als je eine Codezelle. Im Termin lief die Demo auf dem Rohdatensatz; hier läuft sie zuerst auf dem sauberen Datensatz aus diesem Repo, und du siehst, wie eine Prüfregel aussieht, wenn alles in Ordnung ist. Die Zahlen des Rohdatensatzes aus der Demo stehen in der Papierfassung. Buchthema: Prüfungen gespeicherter Daten im Transform-Schritt einer Batch-Strecke (DDIA 2e, Kap. 11 „Extract–Transform–Load“ S. 476; DDIA 2e, Kap. 13 „Trust, but Verify“ S. 575) und die Frage, welche Fehler ein späterer Lauf heilt und welche nicht (DDIA 2e, Kap. 13 „Timeliness and Integrity“ S. 571). Lernziel L3: Prüfregel formulieren, spätere Lieferung einordnen, Urteil ableiten. Dauer: rund 30 Minuten einschließlich Reflexion. Syntax ist nicht klausurrelevant; die Prüfregel in einem Satz und ihre Deutung schon.
 
 ## Was du brauchst
 
 Nur einen Browser und ein Google-Konto für Colab. Öffne das Notebook NB1 Teil A über den Startlink https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_NB1_TeilA.ipynb, führe die Zellen 1 und 2 aus (sie laden `data/clean/variantenumsatz.parquet` und legen die Spalte `date` an) und füge am Ende drei neue Codezellen ein (Menü „Einfügen“, „Codezelle“). Wer kein Colab nutzen will oder kann, arbeitet mit der Papierfassung unten und hat davon keinen Nachteil.
 
-Optional, wenn du den schmutzigen Zwilling aus Moodle (Abschnitt T2, Datei `Variantenumsatz.csv.gz`) hast: In Colab links auf das Ordnersymbol klicken, die Datei hochladen und statt Zelle 1 diese Zeile ausführen; die Spalte `date` entsteht dann erst in Schritt 2:
+Optional, wenn du den Rohdatensatz aus Moodle (Abschnitt T2, Datei `Variantenumsatz.csv.gz`) hast: In Colab links auf das Ordnersymbol klicken, die Datei hochladen und statt Zelle 1 diese Zeile ausführen; die Spalte `date` entsteht dann erst in Schritt 2:
 
 ```python
 df = pd.read_csv("Variantenumsatz.csv.gz", sep=";", decimal=",", dtype={"date_bestand_ums": str})
@@ -34,7 +34,7 @@ df = pd.read_csv("Variantenumsatz.csv.gz", sep=";", decimal=",", dtype={"date_be
 
 Schreibe vor dem Start drei Vorhersagen auf Papier:
 
-1. Wie viele doppelte Zeilen (gleiches Datum, gleiche Variante, gleiche Filiale) erwartest du im sauberen Datensatz, und wie viele im Zwilling: 0, 100, 1.000 oder 10.000?
+1. Wie viele doppelte Zeilen (gleiches Datum, gleiche Variante, gleiche Filiale) erwartest du im sauberen Datensatz, und wie viele im Rohdatensatz: 0, 100, 1.000 oder 10.000?
 2. In welcher Reihenfolge müssen die Prüfregeln „Datumsformat“ und „Duplikate“ laufen, und warum?
 3. Wie zählst du „Tage ohne Zeile je Filiale“, ohne dass jede Filiale die Sonntage als Lücke meldet?
 
@@ -77,9 +77,9 @@ Erwartete Ausgabe auf dem sauberen Datensatz: für alle zwölf Filialen `0`. Die
 
 ## Wenn es nicht läuft (Papierfassung)
 
-Ausgaben der drei Zellen auf dem schmutzigen Zwilling (Live-Demo im Termin, Datensatz mit Seed 42, 401.210 Zeilen gegenüber 399.994 im sauberen Datensatz):
+Ausgaben der drei Zellen auf dem Rohdatensatz (Live-Demo im Termin, Datensatz mit Seed 42, 401.210 Zeilen gegenüber 399.994 im sauberen Datensatz):
 
-| Zelle | Ausgabe auf dem Zwilling | Auf dem sauberen Datensatz |
+| Zelle | Ausgabe auf dem Rohdatensatz | Auf dem sauberen Datensatz |
 |---|---|---|
 | 1 Duplikate | exakt gleiche Zeilen 1.550; gleicher Schlüssel 1.573 | 0 und 0 |
 | 2 Datumsformate | ISO 397.198; Tag.Monat.Jahr 4.012; andere 0; Duplikate nach der Normalisierung 1.598 | 399.994; 0; 0; 0 |
@@ -111,4 +111,4 @@ uv run --with pandas==3.0.5 --with pyarrow==26.0.1 --with matplotlib==3.11.2 --w
 
 ## Quelle
 
-DDIA 2e, Kap. 13 „Timeliness and Integrity“ S. 571; DDIA 2e, Kap. 11 „Extract–Transform–Load“ S. 476; DDIA 2e, Kap. 13 „Trust, but Verify“ S. 575. Konzeptseiten im Paket: [Datenqualität als Reliability](konzepte/datenqualitaet-als-reliability.md), [Timeliness](konzepte/timeliness.md), [Integrity](konzepte/integrity.md), [ETL als Batch](konzepte/etl-als-batch.md). Die Zahlen des Zwillings stammen aus einem Lauf des Demo-Notebooks der Lehrveranstaltung am 08.12.2026; die Zahlen des sauberen Datensatzes aus `data/clean/` dieses Repos.
+DDIA 2e, Kap. 13 „Timeliness and Integrity“ S. 571; DDIA 2e, Kap. 11 „Extract–Transform–Load“ S. 476; DDIA 2e, Kap. 13 „Trust, but Verify“ S. 575. Konzeptseiten im Paket: [Datenqualität als Reliability](konzepte/datenqualitaet-als-reliability.md), [Timeliness](konzepte/timeliness.md), [Integrity](konzepte/integrity.md), [ETL als Batch](konzepte/etl-als-batch.md). Die Zahlen des Rohdatensatzes stammen aus einem Lauf des Demo-Notebooks der Lehrveranstaltung am 08.12.2026; die Zahlen des sauberen Datensatzes aus `data/clean/` dieses Repos.

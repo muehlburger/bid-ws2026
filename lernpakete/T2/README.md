@@ -18,7 +18,7 @@ version: 1
 
 Termin 2 der Lehrveranstaltung Big Data (BID), Samstag, 12.12.2026, 10:30 bis 15:15, Raum RC403. Dieses Paket ist die Textfassung des Termins: Es enthält alles, was du für die beiden Aufgaben, das Quiz Q2 und die Klausuritems zu T2 brauchst. Ein Buch brauchst du nicht; Verweise auf das Buch (Kleppmann/Riccomini, Designing Data-Intensive Applications, 2. Auflage) sind Lesehinweise.
 
-T2 holt den in T1 ausgefallenen Zyklus zur Datenexploration nach (Zyklus 1, Notebook NB1 Teil A) und führt Datenqualität als Frage der Reliability ein (Zyklus 2, sechs Stationen mit Fehlerzeilen aus dem schmutzigen Zwilling des Datensatzes). Beide Zyklen arbeiten am Händlerfall: 42 Filialen, Onlineshop, nächtliche Absatzprognose, die um 6 Uhr fertig sein muss.
+T2 holt den in T1 ausgefallenen Zyklus zur Datenexploration nach (Zyklus 1, Notebook NB1 Teil A) und führt Datenqualität als Frage der Reliability ein (Zyklus 2, sechs Stationen mit Fehlerzeilen aus dem Rohdatensatz). Beide Zyklen arbeiten am Händlerfall: 42 Filialen, Onlineshop, nächtliche Absatzprognose, die um 6 Uhr fertig sein muss.
 
 ## Was du nach T2 kannst
 
@@ -38,7 +38,7 @@ T2 holt den in T1 ausgefallenen Zyklus zur Datenexploration nach (Zyklus 1, Note
 | 11:45 | Musterlösung 1 | Fehlersuche: drei Fehler in einer Deutung; der Sonntag ohne Zeile gegen den Dienstag mit Kassenausfall; Fault ist nicht Failure; Items K5, K6, K-T2-1 | L8, L1 | – |
 | 12:00 | Pause | | – | – |
 | 12:45 | Kurzquiz 1 | fünf Fragen zur Datenexploration in Moodle, im Raum, unbenotet | L8 | ohne |
-| 12:55 | Input 2 | Datenqualität als Reliability: sechs Fehlertypen, Prüfregel, „Was bewirkt eine spätere Lieferung?“, Integrity vor Timeliness; Live-Demo am schmutzigen Zwilling (Duplikate, Datumsformate, Tage ohne Zeile je Filiale) mit Beobachtungsauftrag | L3 | – |
+| 12:55 | Input 2 | Datenqualität als Reliability: sechs Fehlertypen, Prüfregel, „Was bewirkt eine spätere Lieferung?“, Integrity vor Timeliness; Live-Demo am Rohdatensatz (Duplikate, Datumsformate, Tage ohne Zeile je Filiale) mit Beobachtungsauftrag | L3 | – |
 | 13:25 | Aufgabe 2 | Sechs Stationen, zwei Gruppen je Station: Fehler erkennen, Prüfregel, spätere Lieferung, Urteil; 10 Minuten ohne Agent, 15 mit Agent (Prüfregel übersetzen lassen), 20 ohne Agent (Canvas-Feld 4, Tafelkarte) | L3 | Phase 2 |
 | 14:10 | Pause | | – | – |
 | 14:25 | Musterlösung 2 | Stationenrundgang: je Station zwei Minuten Vortrag, 30 Sekunden Ergänzung; Lösungstabelle, „Faults ja, Failures nein“, Canvas-Feld 4; Items K-T2-3, K-T2-4, K-T2-5 | L3, L1 | – |
@@ -68,7 +68,7 @@ Richtwert für zu Hause: rund eine Stunde für dieses Paket, dazu Quiz Q2 in Moo
 | [prompts.md](prompts.md) | Rahmenprompt und Prompts für deinen Agenten |
 | [T2_komplett.md](T2_komplett.md) | alles in einer Datei, zum Hochladen in deinen Agenten (erzeugt) |
 
-Datensatz und Notebook liegen in diesem Repo unter `data/clean/` und `notebooks/`; der Einstieg steht in der [README des Repos](../../README.md). Der schmutzige Zwilling des Datensatzes (mit den sechs Fehlertypen) ist nicht im Repo, sondern in Moodle (Abschnitt T2). Das Lernpaket T1 mit den Grundlagen (vier Qualitäten, Fault gegen Failure, Batch gegen Stream) liegt in [../T1/](../T1/README.md).
+Datensatz und Notebook liegen in diesem Repo unter `data/clean/` und `notebooks/`; der Einstieg steht in der [README des Repos](../../README.md). Der Rohdatensatz (mit den sechs Fehlertypen) ist nicht im Repo, sondern in Moodle (Abschnitt T2). Das Lernpaket T1 mit den Grundlagen (vier Qualitäten, Fault gegen Failure, Batch gegen Stream) liegt in [../T1/](../T1/README.md).
 
 ## Regeln für den Agenten
 

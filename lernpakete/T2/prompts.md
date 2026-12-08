@@ -70,6 +70,6 @@ Einmal am Beginn jeder Sitzung:
 
 - Agent erlaubt in den Phasen mit der Überschrift „mit Agent“. In den Phasen „ohne Agent“ sind Geräte zu.
 - Deklaration auf jedem Blatt: „Agent verwendet: nein / ja, wofür: Erklären, Prüfen, Übersetzen der Prüfregel, Abfragen, Gegenposition, anderes.“ Unbenotet, ohne Folgen.
-- Keine echten Firmendaten, Kundendaten, Personendaten oder Zugangsdaten in einen Agenten. Der synthetische Datensatz, sein schmutziger Zwilling und der Modehändler genügen für alles.
+- Keine echten Firmendaten, Kundendaten, Personendaten oder Zugangsdaten in einen Agenten. Der synthetische Datensatz, sein Rohdatensatz und der Modehändler genügen für alles.
 - Quiz Q2: Versuch 1 ohne Agent und mit Zeitlimit, damit du siehst, wo du stehst. Weitere Versuche frei, mit Agent erlaubt, bitte deklarieren.
 - Klausur und Probeklausur: ohne Agent.

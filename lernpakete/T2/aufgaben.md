@@ -19,7 +19,7 @@ version: 1
 
 Zwei Aufgaben aus dem Termin, hier mit den drei Phasen für die Arbeit zu Hause: ohne Agent, mit Agent, ohne Agent. Im Termin laufen beide Aufgaben mit denselben Phasen und einem Timer am Beamer. Die Übung mit den Prüfregeln als Code steht in [uebung-pruefregeln.md](uebung-pruefregeln.md). Die Selbstkontrolle steht am Ende dieser Datei; sieh erst nach, wenn du Phase 3 abgeschlossen hast. Was auf deinem Blatt steht, hat ein Mensch geschrieben.
 
-Der Fall: Ein Modehändler mit 42 Filialen und Onlineshop berechnet jede Nacht eine Absatzprognose je Filiale und Variante, die um 6 Uhr als Bestellvorschlag vorliegen muss. Der Übungsdatensatz im Repo ist kleiner (12 Filialen, 800 Varianten, rund 400.000 Zeilen); sein schmutziger Zwilling enthält sechs eingebaute Fehlertypen und liegt in Moodle.
+Der Fall: Ein Modehändler mit 42 Filialen und Onlineshop berechnet jede Nacht eine Absatzprognose je Filiale und Variante, die um 6 Uhr als Bestellvorschlag vorliegen muss. Der Übungsdatensatz im Repo ist kleiner (12 Filialen, 800 Varianten, rund 400.000 Zeilen); sein Rohdatensatz enthält sechs eingebaute Fehlertypen und liegt in Moodle.
 
 ## Aufgabe 1: Drei Fragen an den Datensatz (Notebook NB1 Teil A)
 
@@ -64,7 +64,7 @@ Agent verwendet: nein / ja, wofür: Erklären, Prüfen, Abfragen, Gegenposition,
 
 Gruppe zu vier bis fünf, 45 Minuten im Termin (zwei Gruppen je Station); zu Hause allein in etwa 40 Minuten für zwei Stationen deiner Wahl, am besten Station 1 oder 6 und eine aus 2 bis 5. Material: die Stationenkarte (unten), das Case Canvas, ein Stift. Lernziele L3 (**Datenqualität als Reliability**: Prüfregel, spätere Lieferung, Urteil) und L1 (**Fault vs. Failure**).
 
-Jede Karte zeigt drei bis vier Zeilen aus dem schmutzigen Zwilling des Datensatzes; der Fehlertyp steht nicht darauf. Spalten wie im Datensatz: `date_bestand_ums` (Buchungstag), `variantennummer8` (Variante), `filialnummer3` (Filiale), `umsatz_menge_mk9` (Stück), `verkaufspreis_ifw` (Euro), `kz_aktion` (A Aktion, R regulär). Beantworte vier Fragen:
+Jede Karte zeigt drei bis vier Zeilen aus dem Rohdatensatz; der Fehlertyp steht nicht darauf. Spalten wie im Datensatz: `date_bestand_ums` (Buchungstag), `variantennummer8` (Variante), `filialnummer3` (Filiale), `umsatz_menge_mk9` (Stück), `verkaufspreis_ifw` (Euro), `kz_aktion` (A Aktion, R regulär). Beantworte vier Fragen:
 
 1. Welcher Fehler steckt in den Zeilen?
 2. Welche Prüfregel würde ihn in der nächtlichen Pipeline erkennen (ein Satz)?

@@ -10,7 +10,7 @@ quellen: []
 klausurrelevant: true
 sprache: de-AT
 erzeugt: true
-erzeugt_aus: [README.md:dae5115ebcf7, begriffe.md:54a84aeb8a87, konzepte.md:9f87f8c913a8, konzepte/skalenniveau-und-kenngroessen.md:95d5141fdd2d, konzepte/percentiles.md:50304cc5bca4, konzepte/dataframes.md:7628d257abca, konzepte/datenqualitaet-als-reliability.md:e1f6e5d46136, konzepte/fault-vs-failure.md:f337ce72b07f, konzepte/timeliness.md:f4a1500699a9, konzepte/integrity.md:b4e1d3a06c5d, konzepte/timeliness-vs-integrity.md:0861973f72ab, konzepte/etl-als-batch.md:a74462ddda83, konzepte/fault-tolerance.md:d09b10c0dd38, konzepte/kap-02.md:e1c850685087, aufgaben.md:117948aaafe7, uebung-pruefregeln.md:a5528177f539, so-fragt-die-klausur.md:c8ba862bd02c, prompts.md:47695bedb050]
+erzeugt_aus: [README.md:69a55ed85bcb, begriffe.md:54a84aeb8a87, konzepte.md:9f87f8c913a8, konzepte/skalenniveau-und-kenngroessen.md:95d5141fdd2d, konzepte/percentiles.md:50304cc5bca4, konzepte/dataframes.md:7628d257abca, konzepte/datenqualitaet-als-reliability.md:e1f6e5d46136, konzepte/fault-vs-failure.md:f337ce72b07f, konzepte/timeliness.md:f4a1500699a9, konzepte/integrity.md:b4e1d3a06c5d, konzepte/timeliness-vs-integrity.md:0861973f72ab, konzepte/etl-als-batch.md:a74462ddda83, konzepte/fault-tolerance.md:d09b10c0dd38, konzepte/kap-02.md:e1c850685087, aufgaben.md:47882dd7a179, uebung-pruefregeln.md:cb90defa24a0, so-fragt-die-klausur.md:c8ba862bd02c, prompts.md:66588e89bd0a]
 stand: 2026-12-08
 version: 1
 ---
@@ -26,7 +26,7 @@ Alle Teile des Lernpakets hintereinander, für den Upload in einen AI-Agenten od
 
 Termin 2 der Lehrveranstaltung Big Data (BID), Samstag, 12.12.2026, 10:30 bis 15:15, Raum RC403. Dieses Paket ist die Textfassung des Termins: Es enthält alles, was du für die beiden Aufgaben, das Quiz Q2 und die Klausuritems zu T2 brauchst. Ein Buch brauchst du nicht; Verweise auf das Buch (Kleppmann/Riccomini, Designing Data-Intensive Applications, 2. Auflage) sind Lesehinweise.
 
-T2 holt den in T1 ausgefallenen Zyklus zur Datenexploration nach (Zyklus 1, Notebook NB1 Teil A) und führt Datenqualität als Frage der Reliability ein (Zyklus 2, sechs Stationen mit Fehlerzeilen aus dem schmutzigen Zwilling des Datensatzes). Beide Zyklen arbeiten am Händlerfall: 42 Filialen, Onlineshop, nächtliche Absatzprognose, die um 6 Uhr fertig sein muss.
+T2 holt den in T1 ausgefallenen Zyklus zur Datenexploration nach (Zyklus 1, Notebook NB1 Teil A) und führt Datenqualität als Frage der Reliability ein (Zyklus 2, sechs Stationen mit Fehlerzeilen aus dem Rohdatensatz). Beide Zyklen arbeiten am Händlerfall: 42 Filialen, Onlineshop, nächtliche Absatzprognose, die um 6 Uhr fertig sein muss.
 
 ## Was du nach T2 kannst
 
@@ -46,7 +46,7 @@ T2 holt den in T1 ausgefallenen Zyklus zur Datenexploration nach (Zyklus 1, Note
 | 11:45 | Musterlösung 1 | Fehlersuche: drei Fehler in einer Deutung; der Sonntag ohne Zeile gegen den Dienstag mit Kassenausfall; Fault ist nicht Failure; Items K5, K6, K-T2-1 | L8, L1 | – |
 | 12:00 | Pause | | – | – |
 | 12:45 | Kurzquiz 1 | fünf Fragen zur Datenexploration in Moodle, im Raum, unbenotet | L8 | ohne |
-| 12:55 | Input 2 | Datenqualität als Reliability: sechs Fehlertypen, Prüfregel, „Was bewirkt eine spätere Lieferung?“, Integrity vor Timeliness; Live-Demo am schmutzigen Zwilling (Duplikate, Datumsformate, Tage ohne Zeile je Filiale) mit Beobachtungsauftrag | L3 | – |
+| 12:55 | Input 2 | Datenqualität als Reliability: sechs Fehlertypen, Prüfregel, „Was bewirkt eine spätere Lieferung?“, Integrity vor Timeliness; Live-Demo am Rohdatensatz (Duplikate, Datumsformate, Tage ohne Zeile je Filiale) mit Beobachtungsauftrag | L3 | – |
 | 13:25 | Aufgabe 2 | Sechs Stationen, zwei Gruppen je Station: Fehler erkennen, Prüfregel, spätere Lieferung, Urteil; 10 Minuten ohne Agent, 15 mit Agent (Prüfregel übersetzen lassen), 20 ohne Agent (Canvas-Feld 4, Tafelkarte) | L3 | Phase 2 |
 | 14:10 | Pause | | – | – |
 | 14:25 | Musterlösung 2 | Stationenrundgang: je Station zwei Minuten Vortrag, 30 Sekunden Ergänzung; Lösungstabelle, „Faults ja, Failures nein“, Canvas-Feld 4; Items K-T2-3, K-T2-4, K-T2-5 | L3, L1 | – |
@@ -76,7 +76,7 @@ Richtwert für zu Hause: rund eine Stunde für dieses Paket, dazu Quiz Q2 in Moo
 | [prompts.md](#prompts) | Rahmenprompt und Prompts für deinen Agenten |
 | [T2_komplett.md](https://github.com/muehlburger/bid-ws2026/blob/main/lernpakete/T2/T2_komplett.md) | alles in einer Datei, zum Hochladen in deinen Agenten (erzeugt) |
 
-Datensatz und Notebook liegen in diesem Repo unter `data/clean/` und `notebooks/`; der Einstieg steht in der [README des Repos](#readme). Der schmutzige Zwilling des Datensatzes (mit den sechs Fehlertypen) ist nicht im Repo, sondern in Moodle (Abschnitt T2). Das Lernpaket T1 mit den Grundlagen (vier Qualitäten, Fault gegen Failure, Batch gegen Stream) liegt in [../T1/](#readme).
+Datensatz und Notebook liegen in diesem Repo unter `data/clean/` und `notebooks/`; der Einstieg steht in der [README des Repos](#readme). Der Rohdatensatz (mit den sechs Fehlertypen) ist nicht im Repo, sondern in Moodle (Abschnitt T2). Das Lernpaket T1 mit den Grundlagen (vier Qualitäten, Fault gegen Failure, Batch gegen Stream) liegt in [../T1/](#readme).
 
 ## Regeln für den Agenten
 
@@ -984,7 +984,7 @@ Das Kapitel beginnt mit einem Rechenbeispiel aus einem sozialen Netzwerk: Soll d
 
 Zwei Aufgaben aus dem Termin, hier mit den drei Phasen für die Arbeit zu Hause: ohne Agent, mit Agent, ohne Agent. Im Termin laufen beide Aufgaben mit denselben Phasen und einem Timer am Beamer. Die Übung mit den Prüfregeln als Code steht in [uebung-pruefregeln.md](#uebung-pruefregeln). Die Selbstkontrolle steht am Ende dieser Datei; sieh erst nach, wenn du Phase 3 abgeschlossen hast. Was auf deinem Blatt steht, hat ein Mensch geschrieben.
 
-Der Fall: Ein Modehändler mit 42 Filialen und Onlineshop berechnet jede Nacht eine Absatzprognose je Filiale und Variante, die um 6 Uhr als Bestellvorschlag vorliegen muss. Der Übungsdatensatz im Repo ist kleiner (12 Filialen, 800 Varianten, rund 400.000 Zeilen); sein schmutziger Zwilling enthält sechs eingebaute Fehlertypen und liegt in Moodle.
+Der Fall: Ein Modehändler mit 42 Filialen und Onlineshop berechnet jede Nacht eine Absatzprognose je Filiale und Variante, die um 6 Uhr als Bestellvorschlag vorliegen muss. Der Übungsdatensatz im Repo ist kleiner (12 Filialen, 800 Varianten, rund 400.000 Zeilen); sein Rohdatensatz enthält sechs eingebaute Fehlertypen und liegt in Moodle.
 
 ## Aufgabe 1: Drei Fragen an den Datensatz (Notebook NB1 Teil A)
 
@@ -1029,7 +1029,7 @@ Agent verwendet: nein / ja, wofür: Erklären, Prüfen, Abfragen, Gegenposition,
 
 Gruppe zu vier bis fünf, 45 Minuten im Termin (zwei Gruppen je Station); zu Hause allein in etwa 40 Minuten für zwei Stationen deiner Wahl, am besten Station 1 oder 6 und eine aus 2 bis 5. Material: die Stationenkarte (unten), das Case Canvas, ein Stift. Lernziele L3 (**Datenqualität als Reliability**: Prüfregel, spätere Lieferung, Urteil) und L1 (**Fault vs. Failure**).
 
-Jede Karte zeigt drei bis vier Zeilen aus dem schmutzigen Zwilling des Datensatzes; der Fehlertyp steht nicht darauf. Spalten wie im Datensatz: `date_bestand_ums` (Buchungstag), `variantennummer8` (Variante), `filialnummer3` (Filiale), `umsatz_menge_mk9` (Stück), `verkaufspreis_ifw` (Euro), `kz_aktion` (A Aktion, R regulär). Beantworte vier Fragen:
+Jede Karte zeigt drei bis vier Zeilen aus dem Rohdatensatz; der Fehlertyp steht nicht darauf. Spalten wie im Datensatz: `date_bestand_ums` (Buchungstag), `variantennummer8` (Variante), `filialnummer3` (Filiale), `umsatz_menge_mk9` (Stück), `verkaufspreis_ifw` (Euro), `kz_aktion` (A Aktion, R regulär). Beantworte vier Fragen:
 
 1. Welcher Fehler steckt in den Zeilen?
 2. Welche Prüfregel würde ihn in der nächtlichen Pipeline erkennen (ein Satz)?
@@ -1171,13 +1171,13 @@ Erst lesen, wenn Phase 3 abgeschlossen ist.
 
 ## Worum es geht
 
-Die Live-Demo aus Input 2, zum Nachmachen: drei Prüfregeln der nächtlichen Pipeline als je eine Codezelle. Im Termin lief die Demo auf dem schmutzigen Zwilling des Datensatzes; hier läuft sie zuerst auf dem sauberen Datensatz aus diesem Repo, und du siehst, wie eine Prüfregel aussieht, wenn alles in Ordnung ist. Die Zahlen des Zwillings aus der Demo stehen in der Papierfassung. Buchthema: Prüfungen gespeicherter Daten im Transform-Schritt einer Batch-Strecke (DDIA 2e, Kap. 11 „Extract–Transform–Load“ S. 476; DDIA 2e, Kap. 13 „Trust, but Verify“ S. 575) und die Frage, welche Fehler ein späterer Lauf heilt und welche nicht (DDIA 2e, Kap. 13 „Timeliness and Integrity“ S. 571). Lernziel L3: Prüfregel formulieren, spätere Lieferung einordnen, Urteil ableiten. Dauer: rund 30 Minuten einschließlich Reflexion. Syntax ist nicht klausurrelevant; die Prüfregel in einem Satz und ihre Deutung schon.
+Die Live-Demo aus Input 2, zum Nachmachen: drei Prüfregeln der nächtlichen Pipeline als je eine Codezelle. Im Termin lief die Demo auf dem Rohdatensatz; hier läuft sie zuerst auf dem sauberen Datensatz aus diesem Repo, und du siehst, wie eine Prüfregel aussieht, wenn alles in Ordnung ist. Die Zahlen des Rohdatensatzes aus der Demo stehen in der Papierfassung. Buchthema: Prüfungen gespeicherter Daten im Transform-Schritt einer Batch-Strecke (DDIA 2e, Kap. 11 „Extract–Transform–Load“ S. 476; DDIA 2e, Kap. 13 „Trust, but Verify“ S. 575) und die Frage, welche Fehler ein späterer Lauf heilt und welche nicht (DDIA 2e, Kap. 13 „Timeliness and Integrity“ S. 571). Lernziel L3: Prüfregel formulieren, spätere Lieferung einordnen, Urteil ableiten. Dauer: rund 30 Minuten einschließlich Reflexion. Syntax ist nicht klausurrelevant; die Prüfregel in einem Satz und ihre Deutung schon.
 
 ## Was du brauchst
 
 Nur einen Browser und ein Google-Konto für Colab. Öffne das Notebook NB1 Teil A über den Startlink https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_NB1_TeilA.ipynb, führe die Zellen 1 und 2 aus (sie laden `data/clean/variantenumsatz.parquet` und legen die Spalte `date` an) und füge am Ende drei neue Codezellen ein (Menü „Einfügen“, „Codezelle“). Wer kein Colab nutzen will oder kann, arbeitet mit der Papierfassung unten und hat davon keinen Nachteil.
 
-Optional, wenn du den schmutzigen Zwilling aus Moodle (Abschnitt T2, Datei `Variantenumsatz.csv.gz`) hast: In Colab links auf das Ordnersymbol klicken, die Datei hochladen und statt Zelle 1 diese Zeile ausführen; die Spalte `date` entsteht dann erst in Schritt 2:
+Optional, wenn du den Rohdatensatz aus Moodle (Abschnitt T2, Datei `Variantenumsatz.csv.gz`) hast: In Colab links auf das Ordnersymbol klicken, die Datei hochladen und statt Zelle 1 diese Zeile ausführen; die Spalte `date` entsteht dann erst in Schritt 2:
 
 ```python
 df = pd.read_csv("Variantenumsatz.csv.gz", sep=";", decimal=",", dtype={"date_bestand_ums": str})
@@ -1187,7 +1187,7 @@ df = pd.read_csv("Variantenumsatz.csv.gz", sep=";", decimal=",", dtype={"date_be
 
 Schreibe vor dem Start drei Vorhersagen auf Papier:
 
-1. Wie viele doppelte Zeilen (gleiches Datum, gleiche Variante, gleiche Filiale) erwartest du im sauberen Datensatz, und wie viele im Zwilling: 0, 100, 1.000 oder 10.000?
+1. Wie viele doppelte Zeilen (gleiches Datum, gleiche Variante, gleiche Filiale) erwartest du im sauberen Datensatz, und wie viele im Rohdatensatz: 0, 100, 1.000 oder 10.000?
 2. In welcher Reihenfolge müssen die Prüfregeln „Datumsformat“ und „Duplikate“ laufen, und warum?
 3. Wie zählst du „Tage ohne Zeile je Filiale“, ohne dass jede Filiale die Sonntage als Lücke meldet?
 
@@ -1230,9 +1230,9 @@ Erwartete Ausgabe auf dem sauberen Datensatz: für alle zwölf Filialen `0`. Die
 
 ## Wenn es nicht läuft (Papierfassung)
 
-Ausgaben der drei Zellen auf dem schmutzigen Zwilling (Live-Demo im Termin, Datensatz mit Seed 42, 401.210 Zeilen gegenüber 399.994 im sauberen Datensatz):
+Ausgaben der drei Zellen auf dem Rohdatensatz (Live-Demo im Termin, Datensatz mit Seed 42, 401.210 Zeilen gegenüber 399.994 im sauberen Datensatz):
 
-| Zelle | Ausgabe auf dem Zwilling | Auf dem sauberen Datensatz |
+| Zelle | Ausgabe auf dem Rohdatensatz | Auf dem sauberen Datensatz |
 |---|---|---|
 | 1 Duplikate | exakt gleiche Zeilen 1.550; gleicher Schlüssel 1.573 | 0 und 0 |
 | 2 Datumsformate | ISO 397.198; Tag.Monat.Jahr 4.012; andere 0; Duplikate nach der Normalisierung 1.598 | 399.994; 0; 0; 0 |
@@ -1264,7 +1264,7 @@ uv run --with pandas==3.0.5 --with pyarrow==26.0.1 --with matplotlib==3.11.2 --w
 
 ## Quelle
 
-DDIA 2e, Kap. 13 „Timeliness and Integrity“ S. 571; DDIA 2e, Kap. 11 „Extract–Transform–Load“ S. 476; DDIA 2e, Kap. 13 „Trust, but Verify“ S. 575. Konzeptseiten im Paket: [Datenqualität als Reliability](#datenqualitaet-als-reliability), [Timeliness](#timeliness), [Integrity](#integrity), [ETL als Batch](#etl-als-batch). Die Zahlen des Zwillings stammen aus einem Lauf des Demo-Notebooks der Lehrveranstaltung am 08.12.2026; die Zahlen des sauberen Datensatzes aus `data/clean/` dieses Repos.
+DDIA 2e, Kap. 13 „Timeliness and Integrity“ S. 571; DDIA 2e, Kap. 11 „Extract–Transform–Load“ S. 476; DDIA 2e, Kap. 13 „Trust, but Verify“ S. 575. Konzeptseiten im Paket: [Datenqualität als Reliability](#datenqualitaet-als-reliability), [Timeliness](#timeliness), [Integrity](#integrity), [ETL als Batch](#etl-als-batch). Die Zahlen des Rohdatensatzes stammen aus einem Lauf des Demo-Notebooks der Lehrveranstaltung am 08.12.2026; die Zahlen des sauberen Datensatzes aus `data/clean/` dieses Repos.
 
 <a id="so-fragt-die-klausur"></a>
 
@@ -1441,6 +1441,6 @@ Einmal am Beginn jeder Sitzung:
 
 - Agent erlaubt in den Phasen mit der Überschrift „mit Agent“. In den Phasen „ohne Agent“ sind Geräte zu.
 - Deklaration auf jedem Blatt: „Agent verwendet: nein / ja, wofür: Erklären, Prüfen, Übersetzen der Prüfregel, Abfragen, Gegenposition, anderes.“ Unbenotet, ohne Folgen.
-- Keine echten Firmendaten, Kundendaten, Personendaten oder Zugangsdaten in einen Agenten. Der synthetische Datensatz, sein schmutziger Zwilling und der Modehändler genügen für alles.
+- Keine echten Firmendaten, Kundendaten, Personendaten oder Zugangsdaten in einen Agenten. Der synthetische Datensatz, sein Rohdatensatz und der Modehändler genügen für alles.
 - Quiz Q2: Versuch 1 ohne Agent und mit Zeitlimit, damit du siehst, wo du stehst. Weitere Versuche frei, mit Agent erlaubt, bitte deklarieren.
 - Klausur und Probeklausur: ohne Agent.
