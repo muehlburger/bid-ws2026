@@ -12,10 +12,10 @@ status: Pflicht
 sprache: de-AT
 erzeugt: true
 erzeugt_aus: [wiki/vergleiche/batch-vs-stream.md:caf72cc27723]
-stand: 2026-12-06
+stand: 2026-12-08
 version: 1
 ---
-<!-- Auszug aus dem BID-Wiki (vergleiche/batch-vs-stream.md), erzeugt am 2026-12-06 mit build_lernpaket.py. Nicht von Hand ändern. -->
+<!-- Auszug aus dem BID-Wiki (vergleiche/batch-vs-stream.md), erzeugt am 2026-12-08 mit build_lernpaket.py. Nicht von Hand ändern. -->
 
 # Batch vs. Stream
 

@@ -11,11 +11,11 @@ klausurrelevant: true
 status: Pflicht
 sprache: de-AT
 erzeugt: true
-erzeugt_aus: [wiki/konzepte/fault-vs-failure.md:9c64f4451fcc]
-stand: 2026-12-06
+erzeugt_aus: [wiki/konzepte/fault-vs-failure.md:b14ab6204281]
+stand: 2026-12-08
 version: 1
 ---
-<!-- Auszug aus dem BID-Wiki (konzepte/fault-vs-failure.md), erzeugt am 2026-12-06 mit build_lernpaket.py. Nicht von Hand ändern. -->
+<!-- Auszug aus dem BID-Wiki (konzepte/fault-vs-failure.md), erzeugt am 2026-12-08 mit build_lernpaket.py. Nicht von Hand ändern. -->
 
 # Fault vs. Failure
 
@@ -50,7 +50,7 @@ Eine Komponente, deren Fault unmittelbar zum Failure führt, heißt *Single Poin
 
 - Kasse 3 in Graz stürzt ab, die übrigen Kassen verkaufen weiter: Fault.
 - Die Internetleitung einer Filiale fällt aus, die Kasse puffert Buchungen lokal: Fault.
-- Der Shop zeigt deshalb für ganz Graz eine Stunde lang keinen Bestand: Failure.
+- Die Bestandsanzeige für ganz Graz bleibt deshalb eine Stunde leer, obwohl Bestand da ist und die Anzeige zugesagt war: Failure (betrachtetes System: die Bestandsanzeige).
 - Die Absatzprognose ist um 6 Uhr nicht fertig, das Ziel ist verfehlt: Failure.
 - Ein Rechenfehler lässt alle Bestände falsch erscheinen: Failure, auch wenn technisch alles läuft.
 

@@ -10,8 +10,8 @@ quellen: []
 klausurrelevant: true
 sprache: de-AT
 erzeugt: true
-erzeugt_aus: [README.md:6ebbff4d67bd, begriffe.md:365abf61f56b, konzepte.md:06c35163d329, konzepte/entscheidungskette.md:b9cf5f69e6d2, konzepte/big-data-5v.md:c2a579eed053, konzepte/distributed-vs-single-node.md:a9398ea48bcd, konzepte/kap-02.md:e13ddb46e2c2, konzepte/fault-vs-failure.md:83864d7af1b0, konzepte/batch-vs-stream.md:3377e9556944, konzepte/timeliness.md:f6d271023ea0, konzepte/scalability.md:050f36a7b694, konzepte/scaling-up-vs-scaling-out.md:bbf0947d3526, konzepte/response-time.md:6f3866099edc, konzepte/maintainability.md:9e1a24bb10de, konzepte/simplicity.md:29da66b35294, konzepte/operational-vs-analytical-systems.md:3cab39f7b2eb, konzepte/crisp-dm.md:31c1fd03a9c4, konzepte/system-of-record.md:b46de544d335, konzepte/derived-data.md:ea0918f1383d, konzepte/skalenniveau-und-kenngroessen.md:68f070d26599, konzepte/percentiles.md:e6c88e02fcd3, aufgaben.md:e3b8c3b52338, uebung-notebook.md:0e377b2c4afe, so-fragt-die-klausur.md:f506a26daea4, prompts.md:e87be97311a9]
-stand: 2026-12-06
+erzeugt_aus: [README.md:6ebbff4d67bd, begriffe.md:6ea825c6f082, konzepte.md:06c35163d329, konzepte/entscheidungskette.md:9aa0aebebd3f, konzepte/big-data-5v.md:a5dbcf4816aa, konzepte/distributed-vs-single-node.md:eb158d003cb3, konzepte/kap-02.md:e42e7a33bc02, konzepte/fault-vs-failure.md:50a3b50c1264, konzepte/batch-vs-stream.md:c9b37ba7827f, konzepte/timeliness.md:666148030300, konzepte/scalability.md:d1c1ce676262, konzepte/scaling-up-vs-scaling-out.md:bcb14e8c44a8, konzepte/response-time.md:6950c43c7cc5, konzepte/maintainability.md:eb5bbff739af, konzepte/simplicity.md:6a49f38397f5, konzepte/operational-vs-analytical-systems.md:d0efb4640c4f, konzepte/crisp-dm.md:25e47557c6cc, konzepte/system-of-record.md:733a48f15664, konzepte/derived-data.md:47d1bdc0fb70, konzepte/skalenniveau-und-kenngroessen.md:c243d54e3297, konzepte/percentiles.md:ce2ff9b73c86, aufgaben.md:e3b8c3b52338, uebung-notebook.md:0e377b2c4afe, so-fragt-die-klausur.md:f506a26daea4, prompts.md:e87be97311a9]
+stand: 2026-12-08
 version: 1
 ---
 # Lernpaket T1 in einer Datei
@@ -486,7 +486,7 @@ Eine Komponente, deren Fault unmittelbar zum Failure führt, heißt *Single Poin
 
 - Kasse 3 in Graz stürzt ab, die übrigen Kassen verkaufen weiter: Fault.
 - Die Internetleitung einer Filiale fällt aus, die Kasse puffert Buchungen lokal: Fault.
-- Der Shop zeigt deshalb für ganz Graz eine Stunde lang keinen Bestand: Failure.
+- Die Bestandsanzeige für ganz Graz bleibt deshalb eine Stunde leer, obwohl Bestand da ist und die Anzeige zugesagt war: Failure (betrachtetes System: die Bestandsanzeige).
 - Die Absatzprognose ist um 6 Uhr nicht fertig, das Ziel ist verfehlt: Failure.
 - Ein Rechenfehler lässt alle Bestände falsch erscheinen: Failure, auch wenn technisch alles läuft.
 
@@ -1522,6 +1522,8 @@ Hohe Perzentile zählen aus zwei Gründen. Die langsamsten Anfragen gehören oft
 Hier ruft eine Webanwendung sieben Backends parallel auf. Sechs antworten rasch, eines braucht ein Vielfaches; die Nutzerin wartet auf das langsamste.
 
 Rechenregel: Perzentile verschiedener Maschinen oder Zeitfenster darf man nicht mitteln. Man führt die Messwerte oder ihre Histogramme zusammen und bestimmt das Perzentil neu.
+
+Rangregel der LV (Setzung für Übung, Quiz und Klausur): Das Perzentil p ist der Wert an der aufgerundeten Position n mal p der sortierten Reihe; der Median ist bei gerader Anzahl das Mittel der beiden mittleren Werte. Beispiel: zehn Antwortzeiten in Millisekunden, sortiert 12, 15, 18, 20, 22, 25, 30, 41, 85, 190. Median (22 + 25) / 2 = 23,5 ms; p95: Position 10 mal 0,95 = 9,5, aufgerundet 10, also 190 ms. Ein Ziel „p95 unter 100 ms“ ist damit verfehlt, obwohl der Mittelwert 45,8 ms beträgt.
 
 ## Am Modehändler
 

@@ -11,11 +11,11 @@ klausurrelevant: true
 status: Pflicht
 sprache: de-AT
 erzeugt: true
-erzeugt_aus: [wiki/konzepte/percentiles.md:d0f9f6d7c90e]
-stand: 2026-12-06
+erzeugt_aus: [wiki/konzepte/percentiles.md:349a92174c07]
+stand: 2026-12-08
 version: 1
 ---
-<!-- Auszug aus dem BID-Wiki (konzepte/percentiles.md), erzeugt am 2026-12-06 mit build_lernpaket.py. Nicht von Hand ändern. -->
+<!-- Auszug aus dem BID-Wiki (konzepte/percentiles.md), erzeugt am 2026-12-08 mit build_lernpaket.py. Nicht von Hand ändern. -->
 
 # Percentiles
 
@@ -42,6 +42,8 @@ Hohe Perzentile zählen aus zwei Gründen. Die langsamsten Anfragen gehören oft
 Hier ruft eine Webanwendung sieben Backends parallel auf. Sechs antworten rasch, eines braucht ein Vielfaches; die Nutzerin wartet auf das langsamste.
 
 Rechenregel: Perzentile verschiedener Maschinen oder Zeitfenster darf man nicht mitteln. Man führt die Messwerte oder ihre Histogramme zusammen und bestimmt das Perzentil neu.
+
+Rangregel der LV (Setzung für Übung, Quiz und Klausur): Das Perzentil p ist der Wert an der aufgerundeten Position n mal p der sortierten Reihe; der Median ist bei gerader Anzahl das Mittel der beiden mittleren Werte. Beispiel: zehn Antwortzeiten in Millisekunden, sortiert 12, 15, 18, 20, 22, 25, 30, 41, 85, 190. Median (22 + 25) / 2 = 23,5 ms; p95: Position 10 mal 0,95 = 9,5, aufgerundet 10, also 190 ms. Ein Ziel „p95 unter 100 ms“ ist damit verfehlt, obwohl der Mittelwert 45,8 ms beträgt.
 
 ## Am Modehändler
 

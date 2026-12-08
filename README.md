@@ -8,7 +8,7 @@ Am Ende zählt die Klausur in Moodle, ohne Agent. Dein Agent ist hier Coach, nic
 
 ## So startest du
 
-1. Öffne das Lernpaket des Termins: [`lernpakete/T1/README.md`](lernpakete/T1/README.md); T2 bis T5 kommen je eine Woche vor dem Termin dazu.
+1. Öffne das Lernpaket des Termins: [`lernpakete/T1/README.md`](lernpakete/T1/README.md) oder [`lernpakete/T2/README.md`](lernpakete/T2/README.md); T3 bis T5 kommen je eine Woche vor dem Termin dazu.
 2. Mit Agent: Gib ihm die Datei `lernpakete/Tn/Tn_komplett.md` (hochladen, einfügen oder den Link nennen; für T1: https://raw.githubusercontent.com/muehlburger/bid-ws2026/main/lernpakete/T1/T1_komplett.md) und beginne mit dem Rahmenprompt aus `lernpakete/Tn/prompts.md`. Die Datei enthält alles außer den Ausblick-Seiten; dein Agent sieht die Unterordner des Repos nicht, braucht sie aber auch nicht.
 3. Ohne Agent: Lies den Konzeptpfad (`konzepte.md`), mach die Selbsttests auf den Konzeptseiten, bearbeite `aufgaben.md` und vergleiche mit der Selbstkontrolle am Ende der Datei.
 4. Zum Schluss immer ohne Agent: `so-fragt-die-klausur.md`.
@@ -18,7 +18,7 @@ Am Ende zählt die Klausur in Moodle, ohne Agent. Dein Agent ist hier Coach, nic
 | Termin | Datum | Thema | Lernpaket | Werkzeug | Quiz |
 |---|---|---|---|---|---|
 | T1 | Sa 28.11.2026 | Big Data als Architekturfrage, CRISP-DM, Datenexploration | [`lernpakete/T1/`](lernpakete/T1/README.md) | Notebook NB1 Teil A | Q1 |
-| T2 | Sa 12.12.2026 | Verlässliche und änderbare Daten: Datenqualität, System of Record, CSV oder Parquet | folgt | DuckDB und Parquet | Q2 |
+| T2 | Sa 12.12.2026 | Datenexploration (aus T1) und Datenqualität als Reliability: Prüfregel, Timeliness und Integrity | [T2](lernpakete/T2/README.md) | Colab-Notebook, Prüfregeln als Code | Q2 |
 | T3 | Sa 19.12.2026, online | Die Prognose und ihre Verantwortung: Machine Learning als Batch-Schritt, Recht und Ethik | folgt | C4-Modell im Browser | Q3 |
 | T4 | Fr 08.01.2027 | Wachstum und Geschwindigkeit: verteiltes Dateisystem, MapReduce, Antwortzeiten | folgt | Pipeline als DAG | Q4 |
 | T5 | Fr 15.01.2027 | Echtzeit und Architekturentscheidung: Stream Processing, Probeklausur | folgt | Kafka | Q5 |

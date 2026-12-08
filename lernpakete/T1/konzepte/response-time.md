@@ -12,10 +12,10 @@ status: Kern
 sprache: de-AT
 erzeugt: true
 erzeugt_aus: [wiki/konzepte/response-time.md:32bf7d5c8056]
-stand: 2026-12-06
+stand: 2026-12-08
 version: 1
 ---
-<!-- Auszug aus dem BID-Wiki (konzepte/response-time.md), erzeugt am 2026-12-06 mit build_lernpaket.py. Nicht von Hand ändern. -->
+<!-- Auszug aus dem BID-Wiki (konzepte/response-time.md), erzeugt am 2026-12-08 mit build_lernpaket.py. Nicht von Hand ändern. -->
 
 # Response Time
 

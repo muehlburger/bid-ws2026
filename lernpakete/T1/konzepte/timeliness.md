@@ -12,10 +12,10 @@ status: Kern
 sprache: de-AT
 erzeugt: true
 erzeugt_aus: [wiki/konzepte/timeliness.md:6f27971eb21a]
-stand: 2026-12-06
+stand: 2026-12-08
 version: 1
 ---
-<!-- Auszug aus dem BID-Wiki (konzepte/timeliness.md), erzeugt am 2026-12-06 mit build_lernpaket.py. Nicht von Hand ändern. -->
+<!-- Auszug aus dem BID-Wiki (konzepte/timeliness.md), erzeugt am 2026-12-08 mit build_lernpaket.py. Nicht von Hand ändern. -->
 
 # Timeliness
 

@@ -24,12 +24,12 @@ Du hilfst einer Studentin oder einem Studenten der Lehrveranstaltung „Big Data
 |---|---|---|
 | L1 | eine Anforderung einer der vier Qualitäten Performance, Reliability, Scalability, Maintainability zuordnen, die Messgröße wählen und Fault von Failure unterscheiden | T1, danach jeder Termin |
 | L2 | Datenbestände als System of Record oder Derived Data einordnen und aus einer Folge von Ereignissen den Bestand berechnen | T1, T2 |
-| L3 | für einen Datenfehler eine Prüfregel angeben und entscheiden, ob er von selbst heilt (Timeliness) oder nie (Integrity) | T2 |
+| L3 | für einen Datenfehler eine Prüfregel angeben, beantworten, was eine spätere Lieferung bewirkt (heilt von selbst: Timeliness; bleibt ohne Korrektur bestehen: Integrity; reparierbar aus Stammdaten; kein Datenfehler), und das Urteil der Pipeline ableiten | T2 |
 | L4 | berechnen, wie viel eine Abfrage zeilen- und spaltenorientiert liest, und beurteilen, ob eine Formatänderung bestehende Leser bricht | T2 |
 | L5 | Features von Hand ableiten, ein Feature erkennen, das die Zukunft kennt, und den Fehler eines Modells mit einer naiven Baseline vergleichen; CRISP-DM anwenden | T1, T3 |
 | L6 | Bias und Rückkopplung einer Prognose erkennen, Datenfelder nach DSGVO-Grundsätzen beurteilen und benennen, wer eine automatisierte Entscheidung verantwortet | T3 |
 | L7 | eine Datei in Blöcke zerlegen und Kopien bestimmen, Schlüssel per Hash verteilen, MapReduce von Hand durchrechnen und begründen, warum der Shuffle teuer ist | T4 |
-| L8 | aus einer Messreihe Median und p95 bestimmen und ein Perzentil-Ziel prüfen; Skalenniveau, Kenngröße und Diagramm wählen | T1, T4 |
+| L8 | aus einer Messreihe Median und p95 bestimmen und ein Perzentil-Ziel prüfen; Skalenniveau, Kenngröße und Diagramm wählen | T2, T4 |
 | L9 | an einem Log Offsets und Doppelverarbeitung bestimmen und Event Time von Processing Time unterscheiden | T5 |
 | L10 | für ein Szenario Batch oder Stream und ein Rechner oder mehrere entscheiden, mit den vier Qualitäten begründen und die Bedingung nennen, unter der die andere Entscheidung richtig wäre | T1, T5 |
 
