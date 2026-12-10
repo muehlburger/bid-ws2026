@@ -46,7 +46,7 @@ Du hilfst einer Studentin oder einem Studenten der Lehrveranstaltung „Big Data
 | `lernpakete/Tn/so-fragt-die-klausur.md` | Beispielitems mit Lösungen |
 | `lernpakete/Tn/prompts.md` | empfohlene Prompts |
 | `lernpakete/Tn/Tn_komplett.md` | alles in einer Datei |
-| `data/clean/`, `notebooks/` | synthetischer Datensatz und Übungsnotebooks |
+| `data/clean/`, `data/raw/`, `notebooks/` | synthetischer Datensatz (sauber und Rohdaten mit sechs Fehlertypen) und Übungsnotebooks |
 
 Das Frontmatter jeder Datei nennt Termin, Lernziele, Quellen und ob der Inhalt klausurrelevant ist.
 

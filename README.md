@@ -38,18 +38,18 @@ Mehr Prompts stehen im Lernpaket jedes Termins.
 
 - Agent erlaubt in den gekennzeichneten Phasen der Aufgaben und in den Quizzen; gib auf dem Blatt an, wofür du ihn verwendet hast. Das ist unbenotet.
 - Klausur und Probeklausur: ohne Agent.
-- Gib nie echte Firmendaten, Kundendaten oder Zugangsdaten in einen Agenten ein. Für alle Aufgaben genügt der synthetische Datensatz in `data/clean/`.
+- Gib nie echte Firmendaten, Kundendaten oder Zugangsdaten in einen Agenten ein. Für alle Aufgaben genügt der synthetische Datensatz in `data/clean/` und `data/raw/`.
 
 ## Notebooks
 
 | Notebook | Termin | Colab |
 |---|---|---|
 | `notebooks/BID_NB1_TeilA.ipynb` – Datenexploration | T1 | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_NB1_TeilA.ipynb) |
-| `notebooks/BID_T2_Demo_Rohdaten.ipynb` – Live-Demo T2: drei Prüfregeln auf den Rohdaten (Duplikate, Datumsformate, Tage ohne Zeile je Filiale); braucht die Rohdaten aus Moodle (`Variantenumsatz.csv.gz` hochladen oder neben das Notebook legen) | T2 | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_T2_Demo_Rohdaten.ipynb) |
+| `notebooks/BID_T2_Demo_Rohdaten.ipynb` – Live-Demo T2: drei Prüfregeln auf den Rohdaten (Duplikate, Datumsformate, Tage ohne Zeile je Filiale); Zelle 1 lädt die Rohdaten aus `data/raw/` | T2 | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_T2_Demo_Rohdaten.ipynb) |
 
 Weitere Notebooks (NB1 Teil B, NB2, NB3) kommen vor dem jeweiligen Termin dazu.
 
-## Datensatz (`data/clean/`)
+## Datensatz (`data/clean/` und `data/raw/`)
 
 Synthetischer Warenwirtschafts-Export eines Modehändlers: 12 Filialen (Filiale 1 = Onlineshop), 800 Artikelvarianten, 1.7.2024 bis 30.6.2026, 399.994 Zeilen. **Eine Zeile = Tagesumsatz einer Variante in einer Filiale.** Sonntage haben keine Zeile (Filialen geschlossen).
 
@@ -57,6 +57,7 @@ Synthetischer Warenwirtschafts-Export eines Modehändlers: 12 Filialen (Filiale 
 |---|---|
 | `variantenumsatz.parquet`, `Variantenumsatz.csv.gz` | Faktentabelle (Umsatzzeilen); CSV mit `;` und Dezimalkomma |
 | `Variante.csv`, `Filiale.csv`, `Warengruppe.csv`, `Hauptwarengruppe.csv`, `Abteilung.csv`, `Marke.csv`, `Saison.csv` | Stammdaten (Dimensionen) |
+| `data/raw/Variantenumsatz.csv.gz` | **Rohdaten** (T2): derselbe synthetische Datensatz mit sechs eingebauten Fehlertypen (Kassenausfall, Duplikate, gemischte Datumsformate, fehlende Preise, Mengenausreißer, Stockout), 401.210 Zeilen; Stammdaten wie in `data/clean/`. Welche Zeilen betroffen sind, steht nicht im Repo: das ist die Übung (Lernpaket T2). |
 
 Wichtigste Spalten: `date_bestand_ums` (Buchungstag), `variantennummer8`, `filialnummer3`, `verkaufspreis_ifw` (regulärer Listenpreis), `umsatz_menge_mk9` (Stück, negativ = Retoure), `umsatz_wert_ifw` (Umsatz = Menge × regulärer Preis − Reduktionen), `kz_aktion` (A = Aktion, R = regulär).
 

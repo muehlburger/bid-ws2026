@@ -12,10 +12,10 @@ status: Kern
 sprache: de-AT
 erzeugt: true
 erzeugt_aus: [wiki/kapitel/kap-02.md:409622b49034]
-stand: 2026-12-08
+stand: 2026-12-10
 version: 1
 ---
-<!-- Auszug aus dem BID-Wiki (kapitel/kap-02.md), erzeugt am 2026-12-08 mit build_lernpaket.py. Nicht von Hand ändern. -->
+<!-- Auszug aus dem BID-Wiki (kapitel/kap-02.md), erzeugt am 2026-12-10 mit build_lernpaket.py. Nicht von Hand ändern. -->
 
 # Kapitel 2 – Defining Nonfunctional Requirements
 

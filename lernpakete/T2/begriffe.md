@@ -10,8 +10,8 @@ quellen: []
 klausurrelevant: true
 sprache: de-AT
 erzeugt: true
-erzeugt_aus: [konzepte/skalenniveau-und-kenngroessen.md:95d5141fdd2d, konzepte/percentiles.md:50304cc5bca4, konzepte/dataframes.md:7628d257abca, konzepte/star-schema.md:05315f34bc58, konzepte/datenqualitaet-als-reliability.md:e1f6e5d46136, konzepte/fault-vs-failure.md:f337ce72b07f, konzepte/timeliness.md:f4a1500699a9, konzepte/integrity.md:b4e1d3a06c5d, konzepte/timeliness-vs-integrity.md:0861973f72ab, konzepte/etl-als-batch.md:a74462ddda83, konzepte/fault-tolerance.md:d09b10c0dd38, konzepte/kap-02.md:e1c850685087, konzepte/idempotence.md:94b159804401, konzepte/auditing.md:41faa4c8ea6a, konzepte/fragen-kap-01-02.md:e1e02d465c1a]
-stand: 2026-12-08
+erzeugt_aus: [konzepte/skalenniveau-und-kenngroessen.md:9a18e3438aeb, konzepte/percentiles.md:fa169d35b1c6, konzepte/dataframes.md:0d6484d3a403, konzepte/star-schema.md:3ce9284f7aa1, konzepte/datenqualitaet-als-reliability.md:4d7e94ffc89d, konzepte/fault-vs-failure.md:40e7238c33d2, konzepte/timeliness.md:63bf95e8f0cf, konzepte/integrity.md:1fc9d3dfa090, konzepte/timeliness-vs-integrity.md:a8e9069822b1, konzepte/etl-als-batch.md:5af785e67c6d, konzepte/fault-tolerance.md:99ffba25eca8, konzepte/kap-02.md:2727ff9a5aaf, konzepte/idempotence.md:8eface8dbee4, konzepte/auditing.md:1d235a2003c2, konzepte/fragen-kap-01-02.md:d0737512b8ec]
+stand: 2026-12-10
 version: 1
 ---
 

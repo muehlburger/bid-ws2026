@@ -24,10 +24,11 @@ Die Live-Demo aus Input 2, zum Nachmachen: drei Prüfregeln der nächtlichen Pip
 
 Nur einen Browser und ein Google-Konto für Colab. Öffne das Notebook NB1 Teil A über den Startlink https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_NB1_TeilA.ipynb, führe die Zellen 1 und 2 aus (sie laden `data/clean/variantenumsatz.parquet` und legen die Spalte `date` an) und füge am Ende drei neue Codezellen ein (Menü „Einfügen“, „Codezelle“). Wer kein Colab nutzen will oder kann, arbeitet mit der Papierfassung unten und hat davon keinen Nachteil.
 
-Optional, wenn du den Rohdatensatz aus Moodle (Abschnitt T2, Datei `Variantenumsatz.csv.gz`) hast: In Colab links auf das Ordnersymbol klicken, die Datei hochladen und statt Zelle 1 diese Zeile ausführen; die Spalte `date` entsteht dann erst in Schritt 2:
+Optional auf dem Rohdatensatz (`data/raw/Variantenumsatz.csv.gz` im Repo, auch in Moodle, Abschnitt T2): statt Zelle 1 diese Zeilen ausführen; die Spalte `date` entsteht dann erst in Schritt 2. Oder du öffnest gleich das Demo-Notebook der Live-Demo: https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_T2_Demo_Rohdaten.ipynb
 
 ```python
-df = pd.read_csv("Variantenumsatz.csv.gz", sep=";", decimal=",", dtype={"date_bestand_ums": str})
+url = "https://raw.githubusercontent.com/muehlburger/bid-ws2026/main/data/raw/Variantenumsatz.csv.gz"
+df = pd.read_csv(url, sep=";", decimal=",", dtype={"date_bestand_ums": str})
 ```
 
 ## Phase 1 (ohne Agent): Vorhersage

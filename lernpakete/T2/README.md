@@ -68,7 +68,7 @@ Richtwert für zu Hause: rund eine Stunde für dieses Paket, dazu Quiz Q2 in Moo
 | [prompts.md](prompts.md) | Rahmenprompt und Prompts für deinen Agenten |
 | [T2_komplett.md](T2_komplett.md) | alles in einer Datei, zum Hochladen in deinen Agenten (erzeugt) |
 
-Datensatz und Notebook liegen in diesem Repo unter `data/clean/` und `notebooks/`; der Einstieg steht in der [README des Repos](../../README.md). Der Rohdatensatz (mit den sechs Fehlertypen) ist nicht im Repo, sondern in Moodle (Abschnitt T2). Das Lernpaket T1 mit den Grundlagen (vier Qualitäten, Fault gegen Failure, Batch gegen Stream) liegt in [../T1/](../T1/README.md).
+Datensatz und Notebook liegen in diesem Repo unter `data/clean/` und `notebooks/`; der Einstieg steht in der [README des Repos](../../README.md). Der Rohdatensatz (mit den sechs Fehlertypen) liegt unter `data/raw/`, das Demo-Notebook der Live-Demo unter `notebooks/BID_T2_Demo_Rohdaten.ipynb`; welche Zeilen fehlerhaft sind, steht nicht im Repo. Das Lernpaket T1 mit den Grundlagen (vier Qualitäten, Fault gegen Failure, Batch gegen Stream) liegt in [../T1/](../T1/README.md).
 
 ## Regeln für den Agenten
 

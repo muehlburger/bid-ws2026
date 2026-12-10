@@ -12,10 +12,10 @@ status: Pflicht
 sprache: de-AT
 erzeugt: true
 erzeugt_aus: [wiki/vergleiche/timeliness-vs-integrity.md:ca11ad6cf065]
-stand: 2026-12-08
+stand: 2026-12-10
 version: 1
 ---
-<!-- Auszug aus dem BID-Wiki (vergleiche/timeliness-vs-integrity.md), erzeugt am 2026-12-08 mit build_lernpaket.py. Nicht von Hand ändern. -->
+<!-- Auszug aus dem BID-Wiki (vergleiche/timeliness-vs-integrity.md), erzeugt am 2026-12-10 mit build_lernpaket.py. Nicht von Hand ändern. -->
 
 # Timeliness vs. Integrity
 

@@ -10,8 +10,8 @@ quellen: []
 klausurrelevant: true
 sprache: de-AT
 erzeugt: true
-erzeugt_aus: [README.md:69a55ed85bcb, begriffe.md:54a84aeb8a87, konzepte.md:9f87f8c913a8, konzepte/skalenniveau-und-kenngroessen.md:95d5141fdd2d, konzepte/percentiles.md:50304cc5bca4, konzepte/dataframes.md:7628d257abca, konzepte/datenqualitaet-als-reliability.md:e1f6e5d46136, konzepte/fault-vs-failure.md:f337ce72b07f, konzepte/timeliness.md:f4a1500699a9, konzepte/integrity.md:b4e1d3a06c5d, konzepte/timeliness-vs-integrity.md:0861973f72ab, konzepte/etl-als-batch.md:a74462ddda83, konzepte/fault-tolerance.md:d09b10c0dd38, konzepte/kap-02.md:e1c850685087, aufgaben.md:47882dd7a179, uebung-pruefregeln.md:cb90defa24a0, so-fragt-die-klausur.md:c8ba862bd02c, prompts.md:66588e89bd0a]
-stand: 2026-12-08
+erzeugt_aus: [README.md:795d85e7e6a2, begriffe.md:e5577a3af653, konzepte.md:9f87f8c913a8, konzepte/skalenniveau-und-kenngroessen.md:9a18e3438aeb, konzepte/percentiles.md:fa169d35b1c6, konzepte/dataframes.md:0d6484d3a403, konzepte/datenqualitaet-als-reliability.md:4d7e94ffc89d, konzepte/fault-vs-failure.md:40e7238c33d2, konzepte/timeliness.md:63bf95e8f0cf, konzepte/integrity.md:1fc9d3dfa090, konzepte/timeliness-vs-integrity.md:a8e9069822b1, konzepte/etl-als-batch.md:5af785e67c6d, konzepte/fault-tolerance.md:99ffba25eca8, konzepte/kap-02.md:2727ff9a5aaf, aufgaben.md:47882dd7a179, uebung-pruefregeln.md:f92b66e45d32, so-fragt-die-klausur.md:c8ba862bd02c, prompts.md:66588e89bd0a]
+stand: 2026-12-10
 version: 1
 ---
 # Lernpaket T2 in einer Datei
@@ -76,7 +76,7 @@ Richtwert für zu Hause: rund eine Stunde für dieses Paket, dazu Quiz Q2 in Moo
 | [prompts.md](#prompts) | Rahmenprompt und Prompts für deinen Agenten |
 | [T2_komplett.md](https://github.com/muehlburger/bid-ws2026/blob/main/lernpakete/T2/T2_komplett.md) | alles in einer Datei, zum Hochladen in deinen Agenten (erzeugt) |
 
-Datensatz und Notebook liegen in diesem Repo unter `data/clean/` und `notebooks/`; der Einstieg steht in der [README des Repos](#readme). Der Rohdatensatz (mit den sechs Fehlertypen) ist nicht im Repo, sondern in Moodle (Abschnitt T2). Das Lernpaket T1 mit den Grundlagen (vier Qualitäten, Fault gegen Failure, Batch gegen Stream) liegt in [../T1/](#readme).
+Datensatz und Notebook liegen in diesem Repo unter `data/clean/` und `notebooks/`; der Einstieg steht in der [README des Repos](#readme). Der Rohdatensatz (mit den sechs Fehlertypen) liegt unter `data/raw/`, das Demo-Notebook der Live-Demo unter `notebooks/BID_T2_Demo_Rohdaten.ipynb`; welche Zeilen fehlerhaft sind, steht nicht im Repo. Das Lernpaket T1 mit den Grundlagen (vier Qualitäten, Fault gegen Failure, Batch gegen Stream) liegt in [../T1/](#readme).
 
 ## Regeln für den Agenten
 
@@ -1177,10 +1177,11 @@ Die Live-Demo aus Input 2, zum Nachmachen: drei Prüfregeln der nächtlichen Pip
 
 Nur einen Browser und ein Google-Konto für Colab. Öffne das Notebook NB1 Teil A über den Startlink https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_NB1_TeilA.ipynb, führe die Zellen 1 und 2 aus (sie laden `data/clean/variantenumsatz.parquet` und legen die Spalte `date` an) und füge am Ende drei neue Codezellen ein (Menü „Einfügen“, „Codezelle“). Wer kein Colab nutzen will oder kann, arbeitet mit der Papierfassung unten und hat davon keinen Nachteil.
 
-Optional, wenn du den Rohdatensatz aus Moodle (Abschnitt T2, Datei `Variantenumsatz.csv.gz`) hast: In Colab links auf das Ordnersymbol klicken, die Datei hochladen und statt Zelle 1 diese Zeile ausführen; die Spalte `date` entsteht dann erst in Schritt 2:
+Optional auf dem Rohdatensatz (`data/raw/Variantenumsatz.csv.gz` im Repo, auch in Moodle, Abschnitt T2): statt Zelle 1 diese Zeilen ausführen; die Spalte `date` entsteht dann erst in Schritt 2. Oder du öffnest gleich das Demo-Notebook der Live-Demo: https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_T2_Demo_Rohdaten.ipynb
 
 ```python
-df = pd.read_csv("Variantenumsatz.csv.gz", sep=";", decimal=",", dtype={"date_bestand_ums": str})
+url = "https://raw.githubusercontent.com/muehlburger/bid-ws2026/main/data/raw/Variantenumsatz.csv.gz"
+df = pd.read_csv(url, sep=";", decimal=",", dtype={"date_bestand_ums": str})
 ```
 
 ## Phase 1 (ohne Agent): Vorhersage
