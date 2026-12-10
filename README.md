@@ -18,7 +18,7 @@ Am Ende zählt die Klausur in Moodle, ohne Agent. Dein Agent ist hier Coach, nic
 | Termin | Datum | Thema | Lernpaket | Werkzeug | Quiz |
 |---|---|---|---|---|---|
 | T1 | Sa 28.11.2026 | Big Data als Architekturfrage, CRISP-DM, Datenexploration | [`lernpakete/T1/`](lernpakete/T1/README.md) | Notebook NB1 Teil A | Q1 |
-| T2 | Sa 12.12.2026 | Datenexploration (aus T1) und Datenqualität als Reliability: Prüfregel, Timeliness und Integrity | [T2](lernpakete/T2/README.md) | Colab-Notebook, Prüfregeln als Code | Q2 |
+| T2 | Sa 12.12.2026 | Datenexploration (aus T1) und Datenqualität als Reliability: Prüfregel, Timeliness und Integrity | [T2](lernpakete/T2/README.md) | NB1 Teil A, Demo-Notebook Rohdaten, Prüfregeln als Code | Q2 |
 | T3 | Sa 19.12.2026, online | Die Prognose und ihre Verantwortung: Machine Learning als Batch-Schritt, Recht und Ethik | folgt | C4-Modell im Browser | Q3 |
 | T4 | Fr 08.01.2027 | Wachstum und Geschwindigkeit: verteiltes Dateisystem, MapReduce, Antwortzeiten | folgt | Pipeline als DAG | Q4 |
 | T5 | Fr 15.01.2027 | Echtzeit und Architekturentscheidung: Stream Processing, Probeklausur | folgt | Kafka | Q5 |
@@ -45,6 +45,7 @@ Mehr Prompts stehen im Lernpaket jedes Termins.
 | Notebook | Termin | Colab |
 |---|---|---|
 | `notebooks/BID_NB1_TeilA.ipynb` – Datenexploration | T1 | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_NB1_TeilA.ipynb) |
+| `notebooks/BID_T2_Demo_Rohdaten.ipynb` – Live-Demo T2: drei Prüfregeln auf den Rohdaten (Duplikate, Datumsformate, Tage ohne Zeile je Filiale); braucht die Rohdaten aus Moodle (`Variantenumsatz.csv.gz` hochladen oder neben das Notebook legen) | T2 | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_T2_Demo_Rohdaten.ipynb) |
 
 Weitere Notebooks (NB1 Teil B, NB2, NB3) kommen vor dem jeweiligen Termin dazu.
 
