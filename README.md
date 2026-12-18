@@ -46,8 +46,9 @@ Mehr Prompts stehen im Lernpaket jedes Termins.
 |---|---|---|
 | `notebooks/BID_NB1_TeilA.ipynb` – Datenexploration | T1 | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_NB1_TeilA.ipynb) |
 | `notebooks/BID_T2_Demo_Rohdaten.ipynb` – Live-Demo T2: drei Prüfregeln auf den Rohdaten (Duplikate, Datumsformate, Tage ohne Zeile je Filiale); Zelle 1 lädt die Rohdaten aus `data/raw/` | T2 | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_T2_Demo_Rohdaten.ipynb) |
+| `notebooks/BID_NB2_Verkaufsprognose.ipynb` – Verkaufsprognose mit Zeitreihen-Features: Tagesabsatz je Filiale, Kalender- und Lag-Features, naive Baseline, XGBoost, mittlerer absoluter Fehler, drei Experimente (nur Kalender, Leakage, anderer Testzeitraum); fertiger Code, keine Zeile selbst schreiben | T3 | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muehlburger/bid-ws2026/blob/main/notebooks/BID_NB2_Verkaufsprognose.ipynb) |
 
-Weitere Notebooks (NB1 Teil B, NB2, NB3) kommen vor dem jeweiligen Termin dazu.
+Weitere Notebooks (NB1 Teil B, NB3) kommen vor dem jeweiligen Termin dazu.
 
 ## Datensatz (`data/clean/` und `data/raw/`)
 
